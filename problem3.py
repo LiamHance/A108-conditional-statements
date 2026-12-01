@@ -23,3 +23,11 @@
  Enter password: password
  Access denied
 """
+
+a=input("Enter a username")
+if a !="admin":
+    print("Invalid username")
+elif input("Enter Password") =="1234password":
+    print("Access granted")
+else:
+    print("Access denied")
