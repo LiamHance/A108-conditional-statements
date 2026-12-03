@@ -33,3 +33,16 @@ that is an obtuse triangle
 
 
 """
+import math
+
+a=float(input("Enter one side:"))
+b=float(input("Enter a second side:"))
+c=float(input("Enter a third side:"))
+sides= sorted([a, b, c])
+a, b, c, = round(sides[0]), round(sides[1]), round(sides[2])
+if a**2+b**2==c**2:
+    print("That is a right triangle")
+elif a**2+b**2<c**2:
+    print("This is an obtuse triangle")
+else:
+    print("This is an acute triangle")
